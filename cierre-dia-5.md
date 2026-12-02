@@ -43,8 +43,3 @@ pregunta con los fragmentos disponibles sin inventar información."**
 Resultado: **pasó**. Recuperó el fragmento correcto primero y aun así se negó,
 porque el precio está en el catálogo, no en el artículo base. Eso es el corazón
 del RAG: responder solo con la fuente.
-
-## Siguiente paso
-
-Revisar el repositorio completo (`github.com/SolisPDev/mini-proyecto-rag-taranis`)
-antes de publicar el post en LinkedIn.
