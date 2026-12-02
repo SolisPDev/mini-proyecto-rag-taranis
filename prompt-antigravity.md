@@ -29,9 +29,3 @@ Preguntas de prueba:
 - ¿Las respuestas citan el artículo o inventan?
 - ¿La tercera pregunta se negó correctamente?
 - ¿Puedes explicar en tus palabras qué es un chunk y qué es un embedding?
-
-## Frases en inglés para hoy
-1. I build a RAG system. It searches my documents first, then the model answers.
-2. A chunk is a small piece of a document.
-3. An embedding turns text into numbers, so we can search by meaning.
-4. If the answer is not in the document, the system says so.
