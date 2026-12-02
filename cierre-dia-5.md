@@ -44,25 +44,6 @@ Resultado: **pasó**. Recuperó el fragmento correcto primero y aun así se neg�
 porque el precio está en el catálogo, no en el artículo base. Eso es el corazón
 del RAG: responder solo con la fuente.
 
-## Presentación en inglés — 2 minutos (leer en voz alta)
-
-> I built a small RAG demo. I used one document: the Taranis Black article.
-> I split it into nine chunks, by topic. I created embeddings and stored nine
-> vectors in a local vector database. When I ask a question, the system searches
-> the three best chunks and the model answers only with that context. I tested
-> it with a question about the price of the ErgoPro chair. The system refused
-> to answer, because the price is not in the article. It is in the catalog.
-
-Pregunta de entrevista — *Tell me about a recent project:*
-
-> I built a small RAG demo with the Taranis Black article. It searches my
-> documents first, and it answers only with that context. If the answer is not
-> in the document, the system says so. It does not invent data.
-
-Frases del día (Día 5, del plan):
-- *The price is not in the article. It is in the catalog.*
-- *The system refused the question, because the answer is not in the document.*
-
 ## Siguiente paso
 
 Revisar el repositorio completo (`github.com/SolisPDev/mini-proyecto-rag-taranis`)
