@@ -1,6 +1,6 @@
-# Mini proyecto RAG + inglés
+# Mini proyecto RAG
 
-Un demo local de RAG que responde solo con el artículo base de Taranis Black, con un plan de 5 días para poder explicarlo en inglés en entrevistas.
+Un demo local de RAG que responde solo con el artículo base de Taranis Black, con un plan de 5 días.
 
 ## Qué hace el proyecto
 
@@ -19,17 +19,13 @@ Un demo local de RAG que responde solo con el artículo base de Taranis Black, c
 
 ## Plan de 5 días (30 min al día)
 
-Ver `plan.md`: cada día, 15 minutos para construir el RAG en Antigravity y 15 minutos de inglés sobre justo lo que se construyó ese día.
+Ver `plan.md`: cada día se construye un paso del RAG en Antigravity.
 
 - Día 1 — Chunks
 - Día 2 — Embeddings y base vectorial
 - Día 3 — Búsqueda y respuesta
 - Día 4 — Prueba de fuego
-- Día 5 — Cierre en inglés (presentación de 2 minutos)
-
-## Frases en inglés
-
-Ver `english-phrases.md`.
+- Día 5 — Cierre
 
 ## Reglas
 
